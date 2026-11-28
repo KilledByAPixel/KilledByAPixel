@@ -1,4 +1,4 @@
-Frank Force is a programmer and game developer based in Austin, Texas, with 25 years of experience. He has worked at studios including Rooster Teeth, Certain Affinity, Volition, and Midway Games, on games like DOOM, Mafia III, Starhawk, and Red Faction: Guerrilla, and has independently released a large catalog of games and tools. He is the creator of the open source [LittleJS game engine](https://github.com/KilledByAPixel/LittleJS) and [ZzFX sound effects generator.](https://github.com/KilledByAPixel/ZzFX)
+Frank Force is a programmer and game developer based in Austin, Texas, with 25 years of experience. He has worked at studios including Rooster Teeth, Certain Affinity, Volition, and Midway Games, on games like DOOM, Mafia III, Starhawk, and Red Faction: Guerrilla, and has independently released a large catalog of games and tools. He is the creator of the open source [LittleJS game engine](https://github.com/KilledByAPixel/LittleJS) and [ZzFX sound effects generator](https://github.com/KilledByAPixel/ZzFX).
 
 Frank has extensive programming experience in C++ and other languages, and is also known for JavaScript size coding and generative art. He has published over [1,500 tiny JavaScript programs](https://github.com/KilledByAPixel/TinyCode) and won [Best Illusion of the Year 2019](https://www.youtube.com/watch?v=HC0GGkNZPgs) with a JavaScript program. These days he builds most of his work with AI coding agents, and he spends a lot of time with other developers: writing docs and tutorials, giving talks, and running the LittleJS Game Jam and the AI Browser Game Jam.
 
@@ -29,11 +29,11 @@ When not making games, he enjoys cooking, playing guitar, learning Italian, and 
 - [Bounce Back](https://www.newgrounds.com/portal/view/755171) - Retro boomerang roguelite adventure [source](https://github.com/KilledByAPixel/BounceBack) [writeup](https://frankforce.com/bounce-back-postmortem/)
 - [Bogus Roads](https://www.newgrounds.com/portal/view/747570) - Lowrez Retrowave Racing [music](https://soundcloud.com/user-298606692-17573752/sets/bogus-roads-soundtrack)
 - [Undergrowth: A Tale From O Monolith](https://undergrowth.squidband.uk/) - Promo game for the band Squid
-- [GoYumi](https://killedbyapixel.github.io/GoYomi/) - Learn Go on a 9×9 board with an AI coach. [source](https://github.com/KilledByAPixel/GoYomi)
+- [GoYomi](https://killedbyapixel.github.io/GoYomi/) - Learn Go on a 9×9 board with an AI coach. [source](https://github.com/KilledByAPixel/GoYomi)
 - [Reversiology](https://killedbyapixel.github.io/Reversiology/) - Reversi game with built in coach [source](https://github.com/KilledByAPixel/Reversiology)
 
 # Featured Artwork
-- [Astronomic Comics](https://frankforce.com/astronomic-comics-generative-comic-books/) A space comic book generator.
+- [Astronomic Comics](https://frankforce.com/astronomic-comics-generative-comic-books/) - A space comic book generator.
 - [ROIL](https://frankforce.com/roil/) - Abstract painting generator using a space filling algorithm.
 - [Dithered Branches](https://frankforce.com/dithered-branches/) - Generative landscapes from a lo-fi fantasy printer.
 - [Rad Impressions](https://frankforce.com/rad-impressions-on-256art/) - Realistic abstract 3D sculptures.
