@@ -1,10 +1,10 @@
-Frank Force is a programmer and game developer based in Austin Texas. He has worked at studios including Rooster Teeth, Certain Affinity, Volition, and Midway Games, and also has independently released a large catalog of games and tools. He is the creator of the open source [LittleJS game engine](https://github.com/KilledByAPixel/LittleJS) and [ZzFX sound effects generator.](https://github.com/KilledByAPixel/ZzFX)
+Frank Force is a programmer and game developer based in Austin, Texas, with 25 years of experience. He has worked at studios including Rooster Teeth, Certain Affinity, Volition, and Midway Games, on games like DOOM, Mafia III, Starhawk, and Red Faction: Guerrilla, and has independently released a large catalog of games and tools. He is the creator of the open source [LittleJS game engine](https://github.com/KilledByAPixel/LittleJS) and [ZzFX sound effects generator.](https://github.com/KilledByAPixel/ZzFX)
 
-Frank has extensive programming experience in C++ and other languages, but is also known for JavaScript size coding and generative art. He is a master of size coding and has published over [1,000 tiny JavaScript demos.](https://github.com/KilledByAPixel/TinyCode) He has received considerable recognition for his work incuding winning [Best Illusion of the Year 2019](https://www.youtube.com/watch?v=HC0GGkNZPgs) with a JavaScript program.
+Frank has extensive programming experience in C++ and other languages, and is also known for JavaScript size coding and generative art. He has published over [1,500 tiny JavaScript programs](https://github.com/KilledByAPixel/TinyCode) and won [Best Illusion of the Year 2019](https://www.youtube.com/watch?v=HC0GGkNZPgs) with a JavaScript program. These days he builds most of his work with AI coding agents, and he spends a lot of time with other developers: writing docs and tutorials, giving talks, and running the LittleJS Game Jam and the AI Browser Game Jam.
 
-When not making games, he enjoys cooking, gardening, learning Italian, playing guitar, and working on his house, where he lives with his wife and cat.
+When not making games, he enjoys cooking, playing guitar, learning Italian, and working on his house, where he lives with his wife and cat.
 
-[Check out my portfolio on GitHub.](https://killedbyapixel.github.io/)
+[Check out my portfolio](https://killedbyapixel.github.io/) · [frankforce.com](https://frankforce.com/)
 
 # Featured Projects
 - [LittleJS Engine](https://github.com/KilledByAPixel/LittleJS) - Tiny fast open source HTML5 game engine [demos](https://killedbyapixel.github.io/LittleJS/examples/)
@@ -43,10 +43,11 @@ When not making games, he enjoys cooking, gardening, learning Italian, playing g
 - [Tilemoji](https://frankforce.com/tilemoji-tweetable-emoji-art/) - Tweetable abstract art using emojis.
 
 # Featured Talks
-- [JavaScript Haikus](https://youtu.be/CagnRwPkw_M?si=U-Vtt8ydNfHDlP9z) - Live at Nerd Nite Austin 2024
-- [Making Awesome Games with LittleJS](https://youtu.be/_dXKU0WgAj8?si=zRgmLb6SLCjREkmi) - JS GameDev Summit 2022
-- [Skydreams: How I fit a 3D game into 1KB](https://www.youtube.com/watch?v=rFjkGBYDIP0) - Full code walkthrough 2026
-- [Artist Spotlight: Frank Force](https://youtu.be/1IZVAt3Usu8?si=NvPUSl0SDQv5Y1-d) - Interview with 256Art 2023
-- [How to Make a Game in 48 Hours](https://youtu.be/D38NMqssXDw?si=msc_NLvr5VKip1Ap) - Live at MAGFest 2015
-- [How to Make a Game in 48 Hours Revisited](https://youtu.be/n45SHHVga-I?si=OSmrCM8mejjb_qqM) - Live at MAGFest 2018
-- [Make a city sunset with JavaScript in only 140 Bytes](https://www.youtube.com/watch?v=vnx8kI4EcVc) - Self Published 2020
+- [JavaScript Haikus](https://youtu.be/CagnRwPkw_M) - Live at Nerd Nite Austin 2024
+- [Stop Waiting for Perfect, Start Shipping Games](https://youtu.be/bUrujIj-Mok) - Game Dev Advice Interview 2026
+- [Skydreams: How I fit a 3D game into 1KB](https://youtu.be/rFjkGBYDIP0) - Full code walkthrough 2026
+- [Making Awesome Games with LittleJS](https://youtu.be/_dXKU0WgAj8) - JS GameDev Summit 2022
+- [Artist Spotlight: Frank Force](https://youtu.be/1IZVAt3Usu8) - Interview with 256Art 2023
+- [How to Make a Game in 48 Hours](https://youtu.be/D38NMqssXDw) - Live at MAGFest 2015
+- [How to Make a Game in 48 Hours Revisited](https://youtu.be/n45SHHVga-I) - Live at MAGFest 2018
+- [Make a city sunset with JavaScript in only 140 Bytes](https://youtu.be/vnx8kI4EcVc) - Self Published 2020
