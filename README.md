@@ -18,7 +18,8 @@ When not making games, he enjoys cooking, playing guitar, learning Italian, and 
 - [Tiny Code Experiments](https://github.com/KilledByAPixel/TinyCode) - Programs with very small source code
 - [Lentando](https://github.com/KilledByAPixel/lentando) - Private habit and substance tracker [app](https://lentando.3d2k.com/)
 - [fxhash archive](https://github.com/KilledByAPixel/fxhashArchive) - An archive and museum of fxhash on Tezos [app](https://killedbyapixel.github.io/fxhashArchive/gallery)
-- [Arcobaleno](https://github.com/KilledByAPixel/Arcobaleno) - Italian language practice [app](https://killedbyapixel.github.io/Arcobaleno/) 
+- [Arcobaleno](https://github.com/KilledByAPixel/Arcobaleno) - Italian language practice [app](https://killedbyapixel.github.io/Arcobaleno/)
+- [Dual Axis Illusion](https://github.com/KilledByAPixel/Dual-Axis-Illusion) - Best Illusion of the Year 2019 [video](https://www.youtube.com/watch?v=HC0GGkNZPgs)
 
 # Featured Games
 - [SP13KTRA](https://killedbyapixel.github.io/SP13KTRA/) - Full spectrum racing in 13 KB, ported to Dreamcast [source](https://github.com/KilledByAPixel/SP13KTRA)
