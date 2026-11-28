@@ -33,14 +33,14 @@ When not making games, he enjoys cooking, playing guitar, learning Italian, and 
 - [Reversiology](https://killedbyapixel.github.io/Reversiology/) - Reversi game with built in coach [source](https://github.com/KilledByAPixel/Reversiology)
 
 # Featured Artwork
-- [Astronomic Comics](https://frankforce.com/astronomic-comics-generative-comic-books/) - A space comic book generator.
-- [ROIL](https://frankforce.com/roil/) - Abstract painting generator using a space filling algorithm.
-- [Dithered Branches](https://frankforce.com/dithered-branches/) - Generative landscapes from a lo-fi fantasy printer.
-- [Rad Impressions](https://frankforce.com/rad-impressions-on-256art/) - Realistic abstract 3D sculptures.
-- [Divide by Circle](https://frankforce.com/divide-by-circle/) - 3D art made from recursive subdivision.
-- [Auto Park](https://frankforce.com/auto-park-generative-abstract-parking/) - Aerial images of abstract parking lots.
+- [Astronomic Comics](https://frankforce.com/astronomic-comics-generative-comic-books/) - A space comic book generator
+- [ROIL](https://frankforce.com/roil/) - Abstract painting generator using a space filling algorithm
+- [Dithered Branches](https://frankforce.com/dithered-branches/) - Generative landscapes from a lo-fi fantasy printer
+- [Rad Impressions](https://frankforce.com/rad-impressions-on-256art/) - Realistic abstract 3D sculptures
+- [Divide by Circle](https://frankforce.com/divide-by-circle/) - 3D art made from recursive subdivision
+- [Auto Park](https://frankforce.com/auto-park-generative-abstract-parking/) - Aerial images of abstract parking lots
 - [Tree Sky](https://frankforce.com/tree-skyness/) - Generative tree tops scenes
-- [Tilemoji](https://frankforce.com/tilemoji-tweetable-emoji-art/) - Tweetable abstract art using emojis.
+- [Tilemoji](https://frankforce.com/tilemoji-tweetable-emoji-art/) - Tweetable abstract art using emojis
 
 # Featured Talks
 - [JavaScript Haikus](https://youtu.be/CagnRwPkw_M) - Live at Nerd Nite Austin 2024
