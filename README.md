@@ -1,48 +1,62 @@
-Frank Force is a programmer and game developer based in Austin, Texas, with 25 years of experience. He has worked at studios including Rooster Teeth, Certain Affinity, Volition, and Midway Games, on games like DOOM, Mafia III, Starhawk, and Red Faction: Guerrilla, and has independently released a large catalog of games and tools. He is the creator of the open source [LittleJS game engine](https://github.com/KilledByAPixel/LittleJS) and [ZzFX sound effects generator](https://github.com/KilledByAPixel/ZzFX).
+# Hi, I'm Frank Force
 
-Frank has extensive programming experience in C++ and other languages, and is also known for JavaScript size coding and generative art. He has published over [1,500 tiny JavaScript programs](https://github.com/KilledByAPixel/TinyCode) and won [Best Illusion of the Year 2019](https://www.youtube.com/watch?v=HC0GGkNZPgs) with a JavaScript program. These days he builds most of his work with AI coding agents, and he spends a lot of time with other developers: writing docs and tutorials, giving talks, and running the LittleJS Game Jam and the AI Browser Game Jam.
+I'm a programmer, game developer, and technical director in Austin, Texas, with 25 years of experience. I've shipped AAA games including **DOOM (2016)**, **Red Faction: Guerrilla**, **Starhawk**, **Mafia III**, and **Psi-Ops** at studios like Rooster Teeth, Certain Affinity, LightBox Interactive, Volition, and Midway Games. Since 2018 I've run my own studio, releasing over 30 games, engines, and full-stack apps.
 
-When not making games, he enjoys cooking, playing guitar, learning Italian, and working on his house, where he lives with his wife and cat.
+My open source projects, including **[LittleJS](https://github.com/KilledByAPixel/LittleJS)**, **[JSONCrush](https://github.com/KilledByAPixel/JSONCrush)**, **[ZzFX](https://github.com/KilledByAPixel/ZzFX)**, and **[Frank Engine](https://github.com/KilledByAPixel/FrankEngine)**, have over **9,000 GitHub stars**, **64,000 weekly npm downloads**, and **620+ dependent repos**. I'm a 5x JS1024 winner and won [Best Illusion of the Year 2019](https://www.youtube.com/watch?v=HC0GGkNZPgs). Lately I've been building heavily with AI coding agents (multi-agent pipelines, Claude Code plugins, and automated review workflows), writing docs, giving talks, and running the **LittleJS Game Jam** (571 signups) and the **AI Browser Game Jam** (300+ entries).
 
-[Check out my portfolio](https://killedbyapixel.github.io/) · [frankforce.com](https://frankforce.com/)
+[frankforce.com](https://frankforce.com/) · [littlejsengine.com](https://littlejsengine.com/) · [Portfolio](https://killedbyapixel.github.io/) · [itch.io](https://frankforce.itch.io/)
 
-# Featured Projects
-- [LittleJS Engine](https://github.com/KilledByAPixel/LittleJS) - Tiny fast open source HTML5 game engine [demos](https://killedbyapixel.github.io/LittleJS/examples/)
-- [LittleJS AI](https://github.com/KilledByAPixel/LittleJS-AI) - AI toolkit and Claude Code plugin for making games with LittleJS
-- [LittleJS Arcade](https://github.com/KilledByAPixel/LittleJSArcade) - A collection of 50+ classic arcade style games made with LittleJS [app](https://killedbyapixel.github.io/LittleJSArcade/)
-- [ZzFX Sound Effect Generator](https://github.com/KilledByAPixel/ZzFX) - Open source JavaScript Sound FX System [editor](https://killedbyapixel.github.io/ZzFX/)
-- [Almost Television](https://www.youtube.com/@AlmostTelevision) - Agentic TV production studio that makes a weekly 3D comedy show
-- [The Gateless Gate 3D](https://github.com/KilledByAPixel/GatelessGate) - An interactive edition of the Mumonkan, in your browser [app](https://killedbyapixel.github.io/GatelessGate/)
-- [Cosmodial Sky Atlas](https://github.com/KilledByAPixel/Cosmodial) - Night sky explorer and star map [app](https://cosmodial.3d2k.com/)
-- [JSONCrush](https://github.com/KilledByAPixel/JSONCrush) - Compress JSON into URL friendly strings [demo](https://killedbyapixel.github.io/JSONCrush/)
-- [Tiny Code Experiments](https://github.com/KilledByAPixel/TinyCode) - Programs with very small source code
-- [fxhash archive](https://github.com/KilledByAPixel/fxhashArchive) - An archive and museum of fxhash on Tezos [app](https://killedbyapixel.github.io/fxhashArchive/gallery)
-- [Dual Axis Illusion](https://github.com/KilledByAPixel/Dual-Axis-Illusion) - Best Illusion of the Year 2019 [video](https://www.youtube.com/watch?v=HC0GGkNZPgs)
+## Engines & Open Source Tools
 
-# Featured Games
-- [SP13KTRA](https://killedbyapixel.github.io/SP13KTRA/) - Full spectrum racing in 13 KB, ported to Dreamcast [source](https://github.com/KilledByAPixel/SP13KTRA)
-- [Sunshine Golf](https://killedbyapixel.itch.io/sunshine-golf) - Chill minimal 3D golf [source](https://github.com/KilledByAPixel/Golf13K)
-- [DR1V3N WILD](https://www.newgrounds.com/portal/view/972740) - Procedural arcade driving game [source](https://github.com/KilledByAPixel/Drive13K)
-- [Space Huggers](https://www.newgrounds.com/portal/view/819609) - Run and gun platformer roguelike [source](https://github.com/KilledByAPixel/SpaceHuggers) [writeup](https://frankforce.com/space-huggers-how-i-made-a-game-in-13-kilobytes/)
-- [Bounce Back](https://www.newgrounds.com/portal/view/755171) - Retro boomerang roguelite adventure [source](https://github.com/KilledByAPixel/BounceBack) [writeup](https://frankforce.com/bounce-back-postmortem/)
-- [Undergrowth: A Tale From O Monolith](https://undergrowth.squidband.uk/) - Promo game for the band Squid
-- [GoYomi](https://killedbyapixel.github.io/GoYomi/) - Learn Go on a 9×9 board with an AI coach. [source](https://github.com/KilledByAPixel/GoYomi)
+- **[LittleJS Engine](https://github.com/KilledByAPixel/LittleJS)**: Unified 2D/3D zero-dependency WebGL game engine with shadow maps, dynamic lighting, physics, Box2D, and built-in 2D/3D level editors (**4,000+ stars, 28 contributors, 240+ dependents, ~3k npm/wk**) · [site](https://littlejsengine.com/) · [demos](https://killedbyapixel.github.io/LittleJS/examples/)
+- **[LittleJS AI](https://github.com/KilledByAPixel/LittleJS-AI)**: Claude Code plugin and AI kit with skills, templates, and docs for Claude Code, Codex, Cursor, and Copilot, tested across 50+ playable games in the [LittleJS Arcade](https://killedbyapixel.github.io/LittleJSArcade/)
+- **[Frank Engine](https://github.com/KilledByAPixel/FrankEngine)**: Custom C++ game engine with deferred rendering, dynamic lighting and shadows, Box2D physics, an integrated level editor, and both native Windows (DirectX) and WebAssembly/WebGL 2 (Emscripten) builds. Powers **[Piroot](https://killedbyapixel.itch.io/piroot)**.
+- **[JSONCrush](https://github.com/KilledByAPixel/JSONCrush)**: Compresses JSON into compact, URL-friendly strings (**~50,000 npm downloads/wk, 1,600+ stars, 240+ dependents**) · [demo](https://killedbyapixel.github.io/JSONCrush/)
+- **[ZzFX](https://github.com/KilledByAPixel/ZzFX)**: Procedural sound effects synthesizer used in thousands of web games, plus a Playdate C port (**~11,000 npm downloads/wk, ~800 stars, 140+ dependents**) · [editor](https://killedbyapixel.github.io/ZzFX/)
 
-# Featured Artwork
-- [Astronomic Comics](https://frankforce.com/astronomic-comics-generative-comic-books/) - A space comic book generator
-- [ROIL](https://frankforce.com/roil/) - Abstract painting generator using a space filling algorithm
-- [Dithered Branches](https://frankforce.com/dithered-branches/) - Generative landscapes from a lo-fi fantasy printer
-- [Rad Impressions](https://frankforce.com/rad-impressions-on-256art/) - Realistic abstract 3D sculptures
-- [Divide by Circle](https://frankforce.com/divide-by-circle/) - 3D art made from recursive subdivision
-- [Auto Park](https://frankforce.com/auto-park-generative-abstract-parking/) - Aerial images of abstract parking lots
-- [Tree Sky](https://frankforce.com/tree-skyness/) - Generative tree tops scenes
+## AI Projects & Full-Stack Apps
 
-# Featured Talks
-- [JavaScript Haikus](https://youtu.be/CagnRwPkw_M) - Live at Nerd Nite Austin 2024
-- [Stop Waiting for Perfect, Start Shipping Games](https://youtu.be/bUrujIj-Mok) - Game Dev Advice Interview 2026
-- [Skydreams: How I fit a 3D game into 1KB](https://youtu.be/rFjkGBYDIP0) - Full code walkthrough 2026
-- [Making Awesome Games with LittleJS](https://youtu.be/_dXKU0WgAj8) - JS GameDev Summit 2022
-- [Artist Spotlight: Frank Force](https://youtu.be/1IZVAt3Usu8) - Interview with 256Art 2023
-- [How to Make a Game in 48 Hours](https://youtu.be/D38NMqssXDw) - Live at MAGFest 2015
-- [How to Make a Game in 48 Hours Revisited](https://youtu.be/n45SHHVga-I) - Live at MAGFest 2018
-- [Make a city sunset with JavaScript in only 140 Bytes](https://youtu.be/vnx8kI4EcVc) - Self Published 2020
+- **[Almost Television](https://www.youtube.com/@AlmostTelevision)**: Multi-agent 3D TV production studio built on Three.js (~2,400 commits) where AI agents write, direct, voice, model props and sets, and review a weekly 10-minute 3D comedy show
+- **[Cosmodial Sky Atlas](https://cosmodial.3d2k.com/)**: Real-time browser and Google Play planetarium with a custom WebGL renderer that draws ~100,000 real stars smoothly on phones, with no server dependencies. Built as a free, open source alternative to Stellarium. · [source](https://github.com/KilledByAPixel/Cosmodial)
+- **[The Gateless Gate 3D](https://killedbyapixel.github.io/GatelessGate/)**: Interactive 3D edition of *The Mumonkan* with 50+ unique procedural scenes, ambient audio, speech, and a new AI-assisted translation checked against the original classical Chinese · [source](https://github.com/KilledByAPixel/GatelessGate)
+- **[Lentando](https://lentando.3d2k.com/)**: Full-stack, local-first habit and urge tracker (vanilla JS PWA + Google Play) with optional account sync, analytics, and milestone badges, built with no frameworks · [source](https://github.com/KilledByAPixel/Lentando)
+- **[fxhash Archive](https://killedbyapixel.github.io/fxhashArchive/gallery)**: Archive and walkable 3D gallery of generative art on Tezos · [source](https://github.com/KilledByAPixel/fxhashArchive)
+
+## Featured Games & Experiments
+
+- **[Piroot](https://killedbyapixel.itch.io/piroot)**: Open-world physics Metroidvania with no jump button, running my custom C++ engine in the browser via WebAssembly/WebGL 2 (also a Steam demo)
+- **[SP13KTRA](https://killedbyapixel.github.io/SP13KTRA/)**: 3D anti-gravity racer (8 crafts, 10 circuits, procedural music) in 13 KB (13th of 300+ in js13kGames 2026), **ported to Sega Dreamcast at 60 FPS** · [source](https://github.com/KilledByAPixel/SP13KTRA)
+- **[Sunshine Golf](https://killedbyapixel.itch.io/sunshine-golf)**: Complete 3D browser and mobile golf game rebuilt from a 13 KB prototype · [source](https://github.com/KilledByAPixel/Golf13K)
+- **[Bounce Back](https://www.newgrounds.com/portal/view/755171)**: Retro boomerang roguelite in 13 KB (**2nd place, js13kGames 2019**) · [source](https://github.com/KilledByAPixel/BounceBack) · [postmortem](https://frankforce.com/bounce-back-postmortem/)
+- **[Space Huggers](https://www.newgrounds.com/portal/view/819609)**: Destructible roguelike platformer (8th, js13kGames 2021) whose engine became LittleJS · [source](https://github.com/KilledByAPixel/SpaceHuggers) · [writeup](https://frankforce.com/space-huggers-how-i-made-a-game-in-13-kilobytes/)
+- **[DR1V3N WILD](https://www.newgrounds.com/portal/view/972740)**: Procedural 3D arcade driving game (8th, js13kGames 2024) · [source](https://github.com/KilledByAPixel/Drive13K)
+- **[Dual Axis Illusion](https://www.youtube.com/watch?v=HC0GGkNZPgs)**: **Best Illusion of the Year 2019 (1st place)**, written in JavaScript · [source](https://github.com/KilledByAPixel/Dual-Axis-Illusion)
+- **[GoYomi](https://killedbyapixel.github.io/GoYomi/)**: Learn Go on a 9×9 board with a classical AI coach · [source](https://github.com/KilledByAPixel/GoYomi)
+- **[Undergrowth: A Tale From O Monolith](https://undergrowth.squidband.uk/)**: Interactive music video game synced to the track for the band Squid
+- **[LittleJS Arcade](https://killedbyapixel.github.io/LittleJSArcade/)**: 50+ playable classic arcade games built with LittleJS · [source](https://github.com/KilledByAPixel/LittleJSArcade)
+- **[Tiny Code](https://github.com/KilledByAPixel/TinyCode)**: Over 1,500 tiny JavaScript programs, including five JS1024 winners
+
+## Talks & Interviews
+
+- **[Stop Waiting for Perfect, Start Shipping Games](https://youtu.be/bUrujIj-Mok)**: Game Dev Advice Interview (2026)
+- **[Skydreams: How I Fit a 3D Game into 1KB](https://youtu.be/rFjkGBYDIP0)**: Full code walkthrough (2026)
+- **[JavaScript Haikus](https://youtu.be/CagnRwPkw_M)**: Live at Nerd Nite Austin (2024)
+- **[Artist Spotlight: Frank Force](https://youtu.be/1IZVAt3Usu8)**: Interview with 256ART (2023)
+- **[Making Awesome Games with LittleJS](https://youtu.be/_dXKU0WgAj8)**: JS GameDev Summit (2022)
+- **[Make a City Sunset with JavaScript in Only 140 Bytes](https://youtu.be/vnx8kI4EcVc)**: Code breakdown (2020)
+- **[How to Make a Game in 48 Hours Revisited](https://youtu.be/n45SHHVga-I)**: Live at MAGFest (2018) · [Original MAGFest 2015 talk](https://youtu.be/D38NMqssXDw)
+
+## Generative Art
+
+25+ generative art releases on fxhash and 256ART, including:
+- **[Astronomic Comics](https://frankforce.com/astronomic-comics-generative-comic-books/)**: Space comic book generator (exhibited at Austin City Hall People's Gallery)
+- **[Rad Impressions](https://frankforce.com/rad-impressions-on-256art/)**: Raymarched 3D abstract sculptures
+- **[ROIL](https://frankforce.com/roil/)**: Abstract painting generator using a space-filling algorithm
+- **[Dithered Branches](https://frankforce.com/dithered-branches/)**: Generative landscapes from a lo-fi fantasy printer
+- **[Divide by Circle](https://frankforce.com/divide-by-circle/)**: 3D art made from recursive subdivision
+- **[Auto Park](https://frankforce.com/auto-park-generative-abstract-parking/)**: Aerial generative abstract parking lots
+- **[Tree Sky](https://frankforce.com/tree-skyness/)**: Generative treetop scenes
+
+---
+
+When I'm not building software or games, I'm usually cooking, playing guitar, learning Italian, or working on the house in Austin with my wife and cat.
