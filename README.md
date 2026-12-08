@@ -4,7 +4,7 @@ I'm a programmer, game developer, and technical director in Austin, Texas, with 
 
 My open source projects, including **[LittleJS](https://github.com/KilledByAPixel/LittleJS)**, **[JSONCrush](https://github.com/KilledByAPixel/JSONCrush)**, **[ZzFX](https://github.com/KilledByAPixel/ZzFX)**, and **[Frank Engine](https://github.com/KilledByAPixel/FrankEngine)**, have over **9,000 GitHub stars**, **64,000 weekly npm downloads**, and **620+ dependent repos**. I'm a 5x JS1024 winner and won [Best Illusion of the Year 2019](https://www.youtube.com/watch?v=HC0GGkNZPgs). Lately I've been building heavily with AI coding agents (multi-agent pipelines, Claude Code plugins, and automated review workflows), writing docs, giving talks, and running the **LittleJS Game Jam** (571 signups) and the **AI Browser Game Jam** (300+ entries).
 
-[frankforce.com](https://frankforce.com/) · [littlejsengine.com](https://littlejsengine.com/) · [Portfolio](https://killedbyapixel.github.io/) · [itch.io](https://frankforce.itch.io/)
+[Portfolio](https://killedbyapixel.github.io/) · [frankforce.com](https://frankforce.com/) · [littlejsengine.com](https://littlejsengine.com/)
 
 ## Engines & Open Source Tools
 
