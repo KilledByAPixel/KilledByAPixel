@@ -13,6 +13,7 @@ My open source projects, including **[LittleJS](https://github.com/KilledByAPixe
 - **[Frank Engine](https://github.com/KilledByAPixel/FrankEngine)**: Custom C++ game engine with deferred rendering, dynamic lighting and shadows, Box2D physics, an integrated level editor, and both native Windows (DirectX) and WebAssembly/WebGL 2 (Emscripten) builds. Powers **[Piroot](https://killedbyapixel.itch.io/piroot)**.
 - **[JSONCrush](https://github.com/KilledByAPixel/JSONCrush)**: Compresses JSON into compact, URL-friendly strings (**~50,000 npm downloads/wk, 1,600+ stars, 240+ dependents**) · [demo](https://killedbyapixel.github.io/JSONCrush/)
 - **[ZzFX](https://github.com/KilledByAPixel/ZzFX)**: Procedural sound effects synthesizer used in thousands of web games, plus a Playdate C port (**~11,000 npm downloads/wk, ~800 stars, 140+ dependents**) · [editor](https://killedbyapixel.github.io/ZzFX/)
+- **[Song Spectra](https://github.com/KilledByAPixel/song-spectra)**: Generative music maker in your web browser with visualizer. · [demo](https://killedbyapixel.github.io/song-spectra/)
 
 ## AI Projects & Full-Stack Apps
 
